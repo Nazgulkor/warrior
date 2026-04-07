@@ -1,0 +1,31 @@
+# Временные папки движка и сборки
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+ScriptLib/
+
+# Файлы проектов IDE (Visual Studio, Rider, VS Code)
+.vs/
+.idea/
+.vscode/
+.vsconfig
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+
+# Файлы операционной системы
+Thumbs.db
+.DS_Store
+
+# Исключение для плагинов (игнорируем их временные файлы)
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Разрешаем важные файлы в папке Build (если они есть)
+!Build/*/PakBlacklist*.txt
